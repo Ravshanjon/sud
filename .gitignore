@@ -1,0 +1,14 @@
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/logs
+/storage/framework
+/storage/app/private
+.env
+.env.*
+.idea
+.vscode
+.DS_Store
+npm-debug.log
+yarn-error.log

@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Agar file yoki papka bo‘lsa, tegma
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Hamma request’ni public/index.php ga yubor
+    RewriteRule ^(.*)$ public/index.php [L]
+</IfModule>

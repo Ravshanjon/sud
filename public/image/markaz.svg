@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Слой_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 841.9 595.3" style="enable-background:new 0 0 841.9 595.3;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+	.st1{fill:#C1BEBE;}
+</style>
+<g>
+	<g>
+		
+			<image style="overflow:visible;opacity:0.45;" width="542" height="542" xlink:href="46D06B77.png"  transform="matrix(0.24 0 0 0.24 362.76 239.88)">
+		</image>
+		<g>
+			
+				<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="142.4485" y1="482.0853" x2="242.3194" y2="482.0853" gradientTransform="matrix(0.4923 -0.8704 0.8704 0.4923 -93.4684 227.9568)">
+				<stop  offset="0" style="stop-color:#FFFFFF"/>
+				<stop  offset="1" style="stop-color:#EEEBEB"/>
+			</linearGradient>
+			<circle class="st0" cx="420.9" cy="297.8" r="49.9"/>
+		</g>
+	</g>
+	<g>
+		
+			<image style="overflow:visible;opacity:0.45;" width="326" height="327" xlink:href="46D06B72.png"  transform="matrix(0.24 0 0 0.24 388.68 265.56)">
+		</image>
+		<g>
+			
+				<ellipse transform="matrix(0.4923 -0.8704 0.8704 0.4923 -45.5634 517.5399)" class="st1" cx="420.9" cy="297.8" rx="24" ry="24"/>
+		</g>
+	</g>
+</g>
+</svg>
